@@ -61,6 +61,8 @@ After each task, verify the implementation, run the relevant tests, fix issues f
 
 ## 6. Definition of Done
 
+Create a local Git commit after each completed, verified codebase change. Use a descriptive commit message and include only files that belong to that change. Push commits only when the user requests a push.
+
 A feature or phase is **NOT** complete just because code is written. It is complete only when:
 1. Implementation exists in the master codebase.
 2. Frontend, backend, and database integration is verified end-to-end.
